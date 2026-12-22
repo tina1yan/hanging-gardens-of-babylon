@@ -1,6 +1,6 @@
 # 巴比伦空中花园 · 王看见的河
 
-**[下载可编辑的 Blender 工程，约 90 MB](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Hanging-Gardens-of-Babylon.blend)**　·　[B 站中文剧情版](https://www.bilibili.com/video/BV16RUrz4EjY/)　·　[YouTube 无字幕版](https://youtu.be/oxJbIiOiy-8)　·　[English](README.md)
+**[完整教学包 · ZIP，91 MB](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Babylon-Classroom-Kit.zip)**　·　[单独下载 Blender 工程 · 90 MB](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Hanging-Gardens-of-Babylon.blend)　·　[B 站中文剧情版](https://www.bilibili.com/video/BV16RUrz4EjY/)　·　[YouTube 无字幕版](https://youtu.be/oxJbIiOiy-8)　·　[English](README.md)
 
 ![从船头望向层层升起的花园与水渠](river.jpg)
 
@@ -10,7 +10,7 @@
 
 ## 怎么打开
 
-1. 从 [Releases](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/tag/v1.0.0) 下载单独的 **Hanging-Gardens-of-Babylon.blend**。GitHub 自带的源码压缩包只含文字和剧照。
+1. 任选上方一个下载入口。完整教学包含模型、五张剧照和中英文教案。解压后打开 **Hanging-Gardens-of-Babylon.blend**。GitHub 的 **Code → Download ZIP** 只含说明、教案和剧照。
 2. 用 [Blender](https://www.blender.org/download/) 打开，已在 5.2.3 LTS 测试。工程已打包音频，使用程序化材质，自动运行 Python 脚本可以保持关闭。
 3. 用空格键播放。在时间轴输入帧号，按数字小键盘 0 切换摄影机视角。按 F12 可渲染当前画面。电脑较慢时先将输出比例调到 25%。
 4. 工程默认用 CPU 渲染。请先另存一份再改模型。部分人物仅在对应镜头出现。文本编辑器里另有分镜、英文教案、许可说明与中文字幕文本。字幕在后期合成，直接渲染会得到无字幕的画面。
