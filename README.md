@@ -1,6 +1,6 @@
 # The Hanging Gardens of Babylon
 
-**[Download the Blender scene · 90 MB](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Hanging-Gardens-of-Babylon.blend)**　·　[Watch the 40-second film](https://youtu.be/oxJbIiOiy-8)　·　[15-minute lesson](CLASSROOM.md)　·　[中文说明](GUIDE.zh-CN.md)
+**[Classroom kit · ZIP, 91 MB](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Babylon-Classroom-Kit.zip)**　·　[Blender scene only · 90 MB](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Hanging-Gardens-of-Babylon.blend)　·　[Watch the film](https://youtu.be/oxJbIiOiy-8)　·　[15-minute lesson](CLASSROOM.md)　·　[中文说明](GUIDE.zh-CN.md)
 
 [![From a boat on the river, a line of terraced gardens rises above brick arches and waterfalls.](river.jpg)](https://youtu.be/oxJbIiOiy-8)
 
@@ -10,7 +10,7 @@
 
 ## Start exploring
 
-1. Download **[Hanging-Gardens-of-Babylon.blend](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/download/v1.0.0/Hanging-Gardens-of-Babylon.blend)** from [Releases](https://github.com/tina1yan/hanging-gardens-of-babylon/releases/tag/v1.0.0). GitHub's **Code → Download ZIP** contains the teaching materials and stills. The model is a separate release asset.
+1. Choose **one** download above. The classroom kit includes the model, five stills, a lesson and the Chinese guide. Extract it first, then open **Hanging-Gardens-of-Babylon.blend**. GitHub’s **Code → Download ZIP** contains only the guides and stills.
 2. Open the file in [Blender](https://www.blender.org/download/). Tested with **Blender 5.2.3 LTS**. Leave automatic Python execution disabled. Textures are procedural and the original soundtrack is packed into the file.
 3. Press **Space** to play in Solid view. Enter a frame number in the Timeline to jump to a shot. **Numpad 0** toggles camera view. **F12** renders a still. For a quick test, set the output scale to 25%.
 4. Save a copy before editing. The public scene defaults to Cycles on the CPU. Switch to GPU Compute if your hardware supports it. If live playback skips frames, scrub the Timeline or use the film above for real-time viewing.
